@@ -74,8 +74,6 @@ Our first trip to Hokkaido. Tokyo (arrival) → Sapporo/Hokkaido → Otaru → f
 
 ![Hokkaido](images/Hokkaido006.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido007.jpeg){group="Hokkaido"}
-
 ![Hokkaido](images/Hokkaido008.jpeg){group="Hokkaido"}
 
 ![Hokkaido](images/Hokkaido009.jpeg){group="Hokkaido"}
@@ -135,6 +133,8 @@ Our first trip to Hokkaido. Tokyo (arrival) → Sapporo/Hokkaido → Otaru → f
 ![Hokkaido](images/Hokkaido036.jpeg){group="Hokkaido"}
 
 ![Hokkaido](images/Hokkaido037.jpeg){group="Hokkaido"}
+
+![Hokkaido](images/Hokkaido038a.JPG){group="Hokkaido"}
 
 ![Hokkaido](images/Hokkaido038.jpeg){group="Hokkaido"}
 
@@ -242,6 +242,8 @@ Our first trip to Hokkaido. Tokyo (arrival) → Sapporo/Hokkaido → Otaru → f
 
 ![Hokkaido](images/Hokkaido091.jpeg){group="Hokkaido"}
 
+![Sapporo](images/Hokkaido091a.JPG){group="Hokkaido"}
+
 ![Hokkaido](images/Hokkaido092.jpeg){group="Hokkaido"}
 
 ![Hokkaido](images/Hokkaido093.jpeg){group="Hokkaido"}
@@ -286,33 +288,33 @@ Our first trip to Hokkaido. Tokyo (arrival) → Sapporo/Hokkaido → Otaru → f
 
 ![Hokkaido](images/Hokkaido113.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido114.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido114.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido115.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido115.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido116.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido116.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido117.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido117.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido118.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido118.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido119.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido119.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido120.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido120.jpeg){group="Hokkaido"}
 
 ![Hokkaido](images/Hokkaido121.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido122.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido122.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido123.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido123.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido124.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido124.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido125.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido125.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido126.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido126.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido127.jpeg){group="Hokkaido"}
+![RoPax Ferry “Keyaki”](images/Hokkaido127.jpeg){group="Hokkaido"}
 
 ![Hokkaido](images/Hokkaido128.jpeg){group="Hokkaido"}
 
@@ -366,25 +368,25 @@ Our first trip to Hokkaido. Tokyo (arrival) → Sapporo/Hokkaido → Otaru → f
 
 ![Hokkaido](images/Hokkaido153.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido154.jpeg){group="Hokkaido"}
+![Ginza](images/Hokkaido154.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido155.jpeg){group="Hokkaido"}
+![Nihonbashi](images/Hokkaido155.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido156.jpeg){group="Hokkaido"}
+![Nihonbashi](images/Hokkaido156.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido157.jpeg){group="Hokkaido"}
+![Nihonbashi](images/Hokkaido157.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido158.jpeg){group="Hokkaido"}
+![Nihonbashi](images/Hokkaido158.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido159.jpeg){group="Hokkaido"}
+![Nihonbashi](images/Hokkaido159.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido160.jpeg){group="Hokkaido"}
+![Nihonbashi](images/Hokkaido160.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido161.jpeg){group="Hokkaido"}
+![Nihonbashi](images/Hokkaido161.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido162.jpeg){group="Hokkaido"}
+![Nihonbashi](images/Hokkaido162.jpeg){group="Hokkaido"}
 
-![Hokkaido](images/Hokkaido163.jpeg){group="Hokkaido"}
+![Tokyo Stock Exchange](images/Hokkaido163.jpeg){group="Hokkaido"}
 
 ![Hokkaido](images/Hokkaido164.jpeg){group="Hokkaido"}
 
@@ -403,8 +405,6 @@ Our first trip to Hokkaido. Tokyo (arrival) → Sapporo/Hokkaido → Otaru → f
 ![Hokkaido](images/Hokkaido171.jpeg){group="Hokkaido"}
 
 ![Hokkaido](images/Hokkaido172.jpeg){group="Hokkaido"}
-
-![Hokkaido](images/Hokkaido173.jpeg){group="Hokkaido"}
 
 ![Hokkaido](images/Hokkaido174.jpeg){group="Hokkaido"}
 
