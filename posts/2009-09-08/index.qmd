@@ -1,7 +1,7 @@
 ---
 title: "Labour Day 2009 in WA"
 date: "2009-09-08"
-date-modified: "2025-06-18"
+date-modified: "2026-12-01"
 lightbox:
   match: auto
   effect: zoom # fade, zoom
@@ -19,14 +19,32 @@ Despite the weather forecasts, we bravely followed our long weekend plans. Only 
 
 Here are some of our highlights:
 
--   Passage through the North Cascades
--   Stay at the Best Western in Omak
--   The journey from Republic to Kettle Falls
--   Road along Roosevelt Lake
--   Grand Coulee Dam
--   Road along Banks Lake (we drove it three times and once before, for a total of four times)
--   Dry Falls
--   Mosses Lake
--   Pot Holes
--   Othello, with its many Mexican restaurants
--   I-90 through the Cascades
+- Passage through the North Cascades
+- Stay at the Best Western in Omak
+- The journey from Republic to Kettle Falls
+- Road along Roosevelt Lake
+- Grand Coulee Dam
+- Road along Banks Lake (we drove it three times and once before, for a total of four times)
+- Dry Falls
+- Mosses Lake
+- Pot Holes
+- Othello, with its many Mexican restaurants
+- I-90 through the Cascades
+
+![Labour-day-2009-wa](images/Labour-Day-2009-WA01.jpeg){group="Labour-day-2009-wa"}
+
+![Labour-day-2009-wa](images/Labour-Day-2009-WA02.jpeg){group="Labour-day-2009-wa"}
+
+![Labour-day-2009-wa](images/Labour-Day-2009-WA03.jpeg){group="Labour-day-2009-wa"}
+
+![Labour-day-2009-wa](images/Labour-Day-2009-WA04.jpeg){group="Labour-day-2009-wa"}
+
+![Labour-day-2009-wa](images/Labour-Day-2009-WA05.jpeg){group="Labour-day-2009-wa"}
+
+![Labour-day-2009-wa](images/Labour-Day-2009-WA06.jpeg){group="Labour-day-2009-wa"}
+
+![Labour-day-2009-wa](images/Labour-Day-2009-WA07.jpeg){group="Labour-day-2009-wa"}
+
+![Labour-day-2009-wa](images/Labour-Day-2009-WA08.jpeg){group="Labour-day-2009-wa"}
+
+![Labour-day-2009-wa](images/Labour-Day-2009-WA09.jpeg){group="Labour-day-2009-wa"}
